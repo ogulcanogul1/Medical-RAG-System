@@ -1,4 +1,4 @@
-from langchain_classic.embeddings import HuggingFaceEmbeddings
+from langchain_huggingface import HuggingFaceEmbeddings
 
 # "sentence-transformers/all-MiniLM-L6-v2"
 # "text-embedding-3-small"
