@@ -11,7 +11,7 @@ Sistem; klinik kılavuzlar, tıbbi el kitapları ve derleme makaleler gibi **oto
 Bu projenin temel hedefleri:
 
 - Klinik dil ve terminolojiye uygun cevaplar üretmek  
-- “Model sallıyor mu?” problemini azaltmak  
+- “Model uyduruyor mu?” problemini azaltmak  
 - Yanıtları **geri getirilen gerçek metinlere** dayandırmak  
 - Hibrit arama (keyword + semantic) ile daha güçlü retrieval sağlamak  
 - Modüler ve genişletilebilir bir RAG mimarisi kurmak  
@@ -76,9 +76,6 @@ Sorgular, retrieval aşamasından önce **hafif bir ön işleme** tabi tutulur.
 Bu aşamada:
 - Fazla boşluklar temizlenir  
 - Sondaki gereksiz noktalama işaretleri kaldırılır  
-
-Bilinçli olarak **lowercase uygulanmamaktadır**.  
-Bunun sebebi, klinik kısaltmaların (ICU, COPD, ARDS vb.) bozulmasını önlemektir.
 
 ---
 
