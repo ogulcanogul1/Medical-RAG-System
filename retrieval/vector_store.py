@@ -6,18 +6,6 @@ from langchain_pinecone import PineconeVectorStore as PineconeVS
 from config import settings
 
 class PineconeVectorStore:
-    """
-    LangChain tabanlı Vector Store.
-
-    Bu sınıf:
-    - Pinecone index'ine LangChain üzerinden bağlanır
-    - Query text alır (embedding işini LangChain yapar)
-    - Sonuçları LangChain Document formatında döner
-
-    NOT:
-    - Native Pinecone'daki `match` yapısı BURADA YOK
-    - Onun yerine LangChain `Document` objesi var
-    """
 
     def __init__(self):
     

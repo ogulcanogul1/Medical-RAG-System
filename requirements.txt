@@ -1,0 +1,14 @@
+langchain
+langchain-community
+sentence-transformers
+langchain-text-splitters
+langchain_pinecone
+faiss-cpu
+pypdf
+python-dotenv
+tf-keras
+langchain-huggingface
+rank_bm25
+fastapi
+uvicorn
+tqdm

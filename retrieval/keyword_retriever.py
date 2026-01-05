@@ -4,10 +4,7 @@ from typing import List
 
 
 class KeywordRetriever:
-    """
-    BM25 tabanlı keyword retriever.
-    Dense retrieval'dan gelen Document listesi üzerinde çalışır.
-    """
+
 
     def __init__(self, documents: List[Document], k: int = 5):
         
